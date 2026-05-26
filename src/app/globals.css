@@ -1,0 +1,94 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-ivory: #f7f3eb;
+  --color-ivory-muted: #ebe4d6;
+  --color-charcoal: #1c1917;
+  --color-charcoal-soft: #292524;
+  --color-beige: #d4c4a8;
+  --color-beige-warm: #c9b896;
+  --color-brown: #3d2e24;
+  --color-brown-deep: #2a1f18;
+  --color-gold: #b8956a;
+  --color-gold-muted: #9a7d5c;
+  --color-gold-glow: rgba(184, 149, 106, 0.15);
+  --font-display: var(--font-cormorant);
+  --font-serif: var(--font-source-serif);
+  --font-sans: var(--font-dm-sans);
+}
+
+@layer base {
+  * {
+    @apply border-beige/20;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-charcoal text-ivory antialiased;
+    font-family: var(--font-serif), Georgia, serif;
+  }
+
+  ::selection {
+    @apply bg-gold/30 text-ivory;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .grain {
+    position: relative;
+  }
+
+  .grain::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0.04;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    mix-blend-mode: overlay;
+  }
+
+  .glass {
+    @apply border border-ivory/10 bg-charcoal-soft/40 backdrop-blur-xl;
+  }
+
+  .editorial-caption {
+    font-family: var(--font-sans), system-ui, sans-serif;
+    @apply text-[10px] uppercase tracking-[0.25em] text-beige/70;
+  }
+
+  .gold-line {
+    @apply h-px w-12 bg-gradient-to-r from-transparent via-gold to-transparent;
+  }
+
+  .mask-fade-b {
+    mask-image: linear-gradient(to bottom, black 60%, transparent 100%);
+  }
+
+  .mask-fade-t {
+    mask-image: linear-gradient(to top, black 60%, transparent 100%);
+  }
+}
+
+/* Custom cursor — subtle ring on interactive zones */
+@media (pointer: fine) {
+  .cursor-zone {
+    cursor: none;
+  }
+}
+
+/* Immersive era chapters */
+.immersive-era section:nth-of-type(odd) {
+  position: relative;
+}
+
+.immersive-era .font-display {
+  letter-spacing: -0.02em;
+}
