@@ -24,6 +24,7 @@
 
   html {
     scroll-behavior: smooth;
+    background: var(--color-charcoal);
   }
 
   body {
@@ -102,18 +103,55 @@
   }
 }
 
-/* Custom cursor — subtle ring on interactive zones */
-@media (pointer: fine) {
-  .cursor-zone {
-    cursor: none;
-  }
+
+.btn-gold,
+.btn-outline {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.85rem 1.6rem;
+  font-family: var(--font-sans), system-ui, sans-serif;
+  font-size: 11px;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  transition: background 0.3s, color 0.3s, border-color 0.3s;
+}
+.btn-gold {
+  background: var(--color-gold);
+  color: var(--color-charcoal);
+}
+.btn-gold:hover {
+  background: #cfae82;
+}
+.btn-outline {
+  border: 1px solid rgba(247, 243, 235, 0.3);
+  color: var(--color-ivory);
+}
+.btn-outline:hover {
+  border-color: var(--color-gold);
+  color: var(--color-gold);
 }
 
-/* Immersive era chapters */
-.immersive-era section:nth-of-type(odd) {
-  position: relative;
+/* Arched museum doorway */
+.arch {
+  border-radius: 999px 999px 0 0;
 }
 
-.immersive-era .font-display {
-  letter-spacing: -0.02em;
+/* Marble floor of the Great Hall */
+.marble {
+  background:
+    radial-gradient(ellipse at 50% -10%, rgba(255, 220, 160, 0.14), transparent 60%),
+    linear-gradient(180deg, #1f1b18 0%, #171412 100%);
+}
+
+@keyframes door-glow {
+  0%, 100% { opacity: 0.55; }
+  50% { opacity: 0.85; }
+}
+.door-glow {
+  animation: door-glow 4s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .door-glow { animation: none; }
 }

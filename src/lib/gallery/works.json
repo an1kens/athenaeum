@@ -1,0 +1,632 @@
+[
+ {
+  "id": "lascaux",
+  "era": "ancient-world",
+  "title": "Hall of the Bulls",
+  "artist": "Unknown Paleolithic painters",
+  "year": "c. 17,000 BCE",
+  "medium": "Mineral pigment on limestone, Lascaux cave",
+  "q": "File:Lascaux painting.jpg",
+  "note": "Aurochs, horses and deer run across the rock, some drawn over the bulges of the cave wall so they seem to move in torchlight. Nobody knows why they were painted: magic, ritual, memory, or simply wonder."
+ },
+ {
+  "id": "narmer-palette",
+  "era": "ancient-world",
+  "title": "Narmer Palette",
+  "artist": "Unknown Egyptian artist",
+  "year": "c. 3100 BCE",
+  "medium": "Carved siltstone",
+  "q": "File:Narmer Palette.jpg",
+  "note": "A king strikes an enemy in a stack of tidy registers. This is one of the first images built to make power look permanent: the pharaoh is the largest figure because he is the most important, not because he is closest."
+ },
+ {
+  "id": "nebamun-fowling",
+  "era": "ancient-world",
+  "title": "Fowling in the Marshes",
+  "artist": "Tomb of Nebamun, Thebes",
+  "year": "c. 1350 BCE",
+  "medium": "Painted plaster",
+  "q": "Nebamun hunting in the marshes British Museum",
+  "note": "Nebamun hunts birds with his wife and daughter in an endless afterlife holiday. Look at the cat in the reeds and the shimmer of the fish; Egyptian rules for the human body sit beside very sharp observation of animals."
+ },
+ {
+  "id": "nefertiti",
+  "era": "ancient-world",
+  "title": "Bust of Nefertiti",
+  "artist": "Workshop of Thutmose",
+  "year": "c. 1345 BCE",
+  "medium": "Painted limestone and stucco",
+  "q": "Nofretete Neues Museum Berlin bust",
+  "note": "Found in a sculptor's workshop, probably a model for other portraits. The left eye was never inlaid. Over three thousand years later it still sets a standard for elegance."
+ },
+ {
+  "id": "fayum-portrait",
+  "era": "ancient-world",
+  "title": "Fayum Mummy Portrait",
+  "artist": "Unknown Romano-Egyptian painter",
+  "year": "c. 300–325 CE",
+  "medium": "Encaustic (hot wax) on wood",
+  "q": "Fayum mummy portrait woman encaustic",
+  "note": "Painted to be laid over the face of a mummy, these portraits look startlingly modern. Roman realism meets Egyptian eternity: a real person, looking straight back at you."
+ },
+ {
+  "id": "venus-milo",
+  "era": "classical-antiquity",
+  "title": "Venus de Milo",
+  "artist": "Alexandros of Antioch",
+  "year": "c. 130 BCE",
+  "medium": "Parian marble",
+  "q": "File:Venus de Milo Louvre Ma399 n4.jpg",
+  "note": "The twist of the body, the slipping drapery, the calm face: Greek sculptors learned to make stone look like weight shifting from one leg to the other. The missing arms have made her more famous, not less."
+ },
+ {
+  "id": "discobolus",
+  "era": "classical-antiquity",
+  "title": "Discobolus (Discus Thrower)",
+  "artist": "After Myron",
+  "year": "c. 460–450 BCE (Roman copy)",
+  "medium": "Marble copy of a lost bronze",
+  "q": "Discobolus Lancellotti Palazzo Massimo",
+  "note": "An athlete frozen at the top of his wind-up. Myron caught the instant between two movements, a body coiled like a spring, and the idea of the perfect moment was born."
+ },
+ {
+  "id": "laocoon",
+  "era": "classical-antiquity",
+  "title": "Laocoön and His Sons",
+  "artist": "Agesander, Athenodoros and Polydorus",
+  "year": "c. 40–30 BCE",
+  "medium": "Marble",
+  "q": "Laocoon and his sons Pio-Clementino",
+  "note": "A priest and his sons are crushed by sea serpents. When it was dug up in Rome in 1506, Michelangelo came to watch. Its agony taught the Renaissance, and later the Baroque, how to sculpt suffering."
+ },
+ {
+  "id": "alexander-mosaic",
+  "era": "classical-antiquity",
+  "title": "The Alexander Mosaic",
+  "artist": "Unknown, House of the Faun, Pompeii",
+  "year": "c. 100 BCE",
+  "medium": "Floor mosaic, about 1.5 million tesserae",
+  "q": "Battle of Issus mosaic Museo Archeologico Nazionale Naples",
+  "note": "Alexander charges bareheaded while the Persian king Darius turns to flee. Built from tiny stones, it copies a lost Greek painting, a reminder of how much ancient art survives only second-hand."
+ },
+ {
+  "id": "villa-mysteries",
+  "era": "classical-antiquity",
+  "title": "Villa of the Mysteries Frieze",
+  "artist": "Unknown Roman painter",
+  "year": "c. 60–50 BCE",
+  "medium": "Fresco, Pompeii",
+  "q": "Villa of the Mysteries Pompeii fresco frieze",
+  "note": "Life-size figures against a deep red wall act out a secret ritual, probably a rite of Dionysus. Nobody agrees on its story, which is part of its pull."
+ },
+ {
+  "id": "nike-samothrace",
+  "era": "classical-antiquity",
+  "title": "Winged Victory of Samothrace",
+  "artist": "Unknown Hellenistic sculptor",
+  "year": "c. 190 BCE",
+  "medium": "Parian marble",
+  "q": "Nike of Samothrake Louvre",
+  "note": "Victory lands on the prow of a ship, her dress soaked and wrapped by sea wind. No head, no arms, and still all forward motion."
+ },
+ {
+  "id": "justinian-mosaic",
+  "era": "medieval",
+  "title": "Emperor Justinian and His Court",
+  "artist": "Unknown Byzantine mosaicists",
+  "year": "c. 547",
+  "medium": "Glass and stone mosaic, San Vitale, Ravenna",
+  "q": "Mosaic of Justinianus I Basilica of San Vitale",
+  "note": "Flat gold, frontal faces, feet that barely touch the ground. The goal is no longer a believable body but a holy presence, and the emperor's halo blurs church and state."
+ },
+ {
+  "id": "book-of-kells",
+  "era": "medieval",
+  "title": "Chi Rho Page, Book of Kells",
+  "artist": "Unknown Insular monks",
+  "year": "c. 800",
+  "medium": "Ink and pigment on vellum",
+  "q": "KellsFol034rChiRhoMonogram",
+  "note": "One page of the Gospels is given to the first two letters of Christ's name, and the letters dissolve into knots, spirals, cats, mice and angels. Decoration becomes prayer."
+ },
+ {
+  "id": "bayeux",
+  "era": "medieval",
+  "title": "Bayeux Tapestry",
+  "artist": "Unknown English embroiderers",
+  "year": "c. 1070s",
+  "medium": "Wool embroidery on linen, about 70 m long",
+  "q": "Bayeux Tapestry scene 57 Harold death",
+  "note": "The Norman conquest of England, told like a comic strip. In this scene Harold falls; the margins carry dead soldiers and stripped armour."
+ },
+ {
+  "id": "giotto-lamentation",
+  "era": "medieval",
+  "title": "Lamentation",
+  "artist": "Giotto di Bondone",
+  "year": "c. 1305",
+  "medium": "Fresco, Scrovegni Chapel, Padua",
+  "q": "Giotto Lamentation Scrovegni Chapel",
+  "note": "Mourners crowd around the dead Christ; two sit with their backs to us. Giotto gave painted bodies weight and painted grief real faces, and the long road to the Renaissance starts here."
+ },
+ {
+  "id": "duccio-maesta",
+  "era": "medieval",
+  "title": "Maestà",
+  "artist": "Duccio di Buoninsegna",
+  "year": "1308–1311",
+  "medium": "Tempera and gold on wood",
+  "q": "Duccio Maesta Museo dell'Opera del Duomo Siena front",
+  "note": "The Virgin enthroned among rows of saints and angels. When it was finished, the people of Siena carried it through the streets to the cathedral with bells ringing."
+ },
+ {
+  "id": "gent-altarpiece",
+  "era": "medieval",
+  "title": "Ghent Altarpiece (closed)",
+  "artist": "Hubert and Jan van Eyck",
+  "year": "1432",
+  "medium": "Oil on panel",
+  "q": "File:Ghent Altarpiece (closed, after restoration).jpg",
+  "note": "Painted at the very edge of the Middle Ages, it uses oil paint to capture light on stone, cloth and skin with a new precision. Closed, it shows the Annunciation and the donors kneeling; opened on feast days, it blazed with colour."
+ },
+ {
+  "id": "arnolfini",
+  "era": "renaissance",
+  "title": "The Arnolfini Portrait",
+  "artist": "Jan van Eyck",
+  "year": "1434",
+  "medium": "Oil on oak panel",
+  "q": "Van Eyck Arnolfini Portrait National Gallery",
+  "note": "A merchant couple in a room so exact you can count the beads. In the convex mirror on the back wall, two more figures stand in the doorway, perhaps the painter himself, who signed the wall: 'Jan van Eyck was here.'"
+ },
+ {
+  "id": "birth-of-venus",
+  "era": "renaissance",
+  "title": "The Birth of Venus",
+  "artist": "Sandro Botticelli",
+  "year": "c. 1484–1486",
+  "medium": "Tempera on canvas",
+  "q": "Sandro Botticelli La nascita di Venere Uffizi",
+  "note": "A pagan goddess, life-size and nude, painted for a Florentine family. Botticelli treats ancient myth with the seriousness of a church painting; that confidence is the Renaissance."
+ },
+ {
+  "id": "last-supper",
+  "era": "renaissance",
+  "title": "The Last Supper",
+  "artist": "Leonardo da Vinci",
+  "year": "c. 1495–1498",
+  "medium": "Tempera and oil on plaster, Milan",
+  "q": "File:The Last Supper - Leonardo Da Vinci - High Resolution 32x16.jpg",
+  "note": "Christ has just said one of them will betray him, and the news ripples down the table in groups of three. Every line of the room's perspective points to his head."
+ },
+ {
+  "id": "mona-lisa",
+  "era": "renaissance",
+  "title": "Mona Lisa",
+  "artist": "Leonardo da Vinci",
+  "year": "c. 1503–1519",
+  "medium": "Oil on poplar panel",
+  "q": "Mona Lisa, by Leonardo da Vinci, from C2RMF retouched",
+  "note": "Leonardo blurred the corners of the mouth and eyes into shadow (sfumato, 'like smoke'), so her expression never settles. He kept working on it for over a decade and never handed it over."
+ },
+ {
+  "id": "creation-adam",
+  "era": "renaissance",
+  "title": "The Creation of Adam",
+  "artist": "Michelangelo",
+  "year": "c. 1512",
+  "medium": "Fresco, Sistine Chapel ceiling",
+  "q": "Michelangelo Creation of Adam cropped",
+  "note": "Two fingers almost touch. Adam lies heavy and passive; God rushes in, full of force. The small gap between them is one of the most charged empty spaces in art."
+ },
+ {
+  "id": "school-of-athens",
+  "era": "renaissance",
+  "title": "The School of Athens",
+  "artist": "Raphael",
+  "year": "1509–1511",
+  "medium": "Fresco, Vatican Palace",
+  "q": "Raffaello Sanzio The School of Athens Stanza della Segnatura",
+  "note": "Plato points up to ideas, Aristotle gestures down to the world, and every great Greek thinker gathers under a vault like St Peter's. Raphael gave several of them the faces of his fellow artists."
+ },
+ {
+  "id": "calling-matthew",
+  "era": "baroque",
+  "title": "The Calling of Saint Matthew",
+  "artist": "Caravaggio",
+  "year": "1599–1600",
+  "medium": "Oil on canvas",
+  "q": "The Calling of Saint Matthew Caravaggio Contarelli",
+  "note": "A shaft of light cuts across a dim tax office as Christ points at Matthew. Caravaggio put a holy moment among ordinary men counting coins, lit like a stage."
+ },
+ {
+  "id": "judith-holofernes",
+  "era": "baroque",
+  "title": "Judith Beheading Holofernes",
+  "artist": "Caravaggio",
+  "year": "c. 1598–1599",
+  "medium": "Oil on canvas",
+  "q": "Caravaggio Judith Beheading Holofernes Barberini",
+  "note": "Judith leans away from the act even as she does it; her maid watches, ready with the sack. The violence is shocking, but the hesitation is what stays with you."
+ },
+ {
+  "id": "artemisia-judith",
+  "era": "baroque",
+  "title": "Judith Slaying Holofernes",
+  "artist": "Artemisia Gentileschi",
+  "year": "c. 1620",
+  "medium": "Oil on canvas",
+  "q": "Artemisia Gentileschi - Judith Beheading Holofernes - WGA8563",
+  "note": "Compare it with Caravaggio's version next door. Gentileschi's Judith doesn't flinch: she and her maid work together, sleeves rolled up, arms locked. It's one of the most powerful paintings of the century."
+ },
+ {
+  "id": "las-meninas",
+  "era": "baroque",
+  "title": "Las Meninas",
+  "artist": "Diego Velázquez",
+  "year": "1656",
+  "medium": "Oil on canvas",
+  "q": "Las Meninas, by Diego Velázquez, from Prado in Google Earth",
+  "note": "The little princess, her maids, a dwarf, a dog, and Velázquez himself at his easel. In the mirror at the back are the king and queen, standing where you are standing. Who is looking at whom?"
+ },
+ {
+  "id": "night-watch",
+  "era": "baroque",
+  "title": "The Night Watch",
+  "artist": "Rembrandt van Rijn",
+  "year": "1642",
+  "medium": "Oil on canvas",
+  "q": "The Night Watch Rembrandt Rijksmuseum",
+  "note": "A city militia company bursts into motion instead of lining up for a group portrait. It isn't actually set at night: centuries of darkened varnish gave it the name."
+ },
+ {
+  "id": "pearl-earring",
+  "era": "baroque",
+  "title": "Girl with a Pearl Earring",
+  "artist": "Johannes Vermeer",
+  "year": "c. 1665",
+  "medium": "Oil on canvas",
+  "q": "Meisje met de parel Vermeer Mauritshuis",
+  "note": "Not a portrait but a 'tronie', a study of a face and a costume. The pearl is just two strokes of paint, one bright highlight and one soft reflection."
+ },
+ {
+  "id": "pilgrimage-cythera",
+  "era": "rococo",
+  "title": "The Embarkation for Cythera",
+  "artist": "Antoine Watteau",
+  "year": "1717",
+  "medium": "Oil on canvas",
+  "q": "Watteau Pilgrimage to Cythera Louvre",
+  "note": "Couples linger before leaving (or returning from) the island of love. Watteau invented the fête galante, a dream of elegant leisure tinged with melancholy because it can't last."
+ },
+ {
+  "id": "boucher-venus",
+  "era": "rococo",
+  "title": "The Toilet of Venus",
+  "artist": "François Boucher",
+  "year": "1751",
+  "medium": "Oil on canvas",
+  "q": "File:WLA metmuseum The Toilet of Venus by Francois Boucher 1751.jpg",
+  "note": "Painted for Madame de Pompadour's bathroom. Pinks, pearls, doves and silk: pleasure as the whole subject, without apology."
+ },
+ {
+  "id": "pompadour",
+  "era": "rococo",
+  "title": "Madame de Pompadour",
+  "artist": "François Boucher",
+  "year": "1756",
+  "medium": "Oil on canvas",
+  "q": "Boucher Madame de Pompadour 1756 Alte Pinakothek",
+  "note": "The king's favourite, painted with books, letters and music around her. Beneath the ribbons, the portrait argues she is a patron and an intellectual, not just a beauty."
+ },
+ {
+  "id": "swing",
+  "era": "rococo",
+  "title": "The Swing",
+  "artist": "Jean-Honoré Fragonard",
+  "year": "1767",
+  "medium": "Oil on canvas",
+  "q": "File:Fragonard, The Swing.jpg",
+  "note": "A young woman kicks off her slipper toward her hidden lover while an unsuspecting man pushes the swing. Flirtation, secrecy and frothy foliage: the Rococo in one frame."
+ },
+ {
+  "id": "young-girl-reading",
+  "era": "rococo",
+  "title": "A Young Girl Reading",
+  "artist": "Jean-Honoré Fragonard",
+  "year": "c. 1769",
+  "medium": "Oil on canvas",
+  "q": "Fragonard Young Girl Reading National Gallery of Art",
+  "note": "Painted quickly, with visible, fluent strokes; X-rays show he first painted a different face. A private, absorbed moment instead of a performance."
+ },
+ {
+  "id": "oath-horatii",
+  "era": "neoclassicism",
+  "title": "Oath of the Horatii",
+  "artist": "Jacques-Louis David",
+  "year": "1784",
+  "medium": "Oil on canvas",
+  "q": "Jacques-Louis David Le Serment des Horaces Louvre",
+  "note": "Three brothers swear to fight for Rome while the women collapse in grief at the side. Straight lines, hard light, clear duty: a painting that reads like a command, five years before the Revolution."
+ },
+ {
+  "id": "death-of-marat",
+  "era": "neoclassicism",
+  "title": "The Death of Marat",
+  "artist": "Jacques-Louis David",
+  "year": "1793",
+  "medium": "Oil on canvas",
+  "q": "Death of Marat by David",
+  "note": "The revolutionary journalist lies murdered in his bath, still holding his pen. David turned a political killing into a martyrdom, with the large empty wall above him as silent as a tomb."
+ },
+ {
+  "id": "napoleon-alps",
+  "era": "neoclassicism",
+  "title": "Napoleon Crossing the Alps",
+  "artist": "Jacques-Louis David",
+  "year": "1801",
+  "medium": "Oil on canvas",
+  "q": "Jacques-Louis David Napoleon Crossing the Alps Malmaison",
+  "note": "In reality Napoleon crossed on a mule. Here the horse rears, the cloak flies, and the names of Hannibal and Charlemagne are carved into the rocks below. This is propaganda, and magnificent."
+ },
+ {
+  "id": "recamier",
+  "era": "neoclassicism",
+  "title": "Madame Récamier",
+  "artist": "Jacques-Louis David",
+  "year": "1800",
+  "medium": "Oil on canvas",
+  "q": "File:Madame Récamier, née Julie (dite Juliette) Bernard - Jacques-Louis David - Musée duLouvre Peintures INV 3708.jpg",
+  "note": "A Paris society hostess on an antique-style couch, barefoot in a white dress. The room is almost empty; the fashion of the day was to look like ancient Rome."
+ },
+ {
+  "id": "grande-odalisque",
+  "era": "neoclassicism",
+  "title": "Grande Odalisque",
+  "artist": "Jean-Auguste-Dominique Ingres",
+  "year": "1814",
+  "medium": "Oil on canvas",
+  "q": "File:Jean Auguste Dominique Ingres, La Grande Odalisque, 1814.jpg",
+  "note": "Critics complained her back had too many vertebrae. Ingres stretched the body for the sake of line, a smooth, cool surface hiding a very un-classical fantasy."
+ },
+ {
+  "id": "third-of-may",
+  "era": "romanticism",
+  "title": "The Third of May 1808",
+  "artist": "Francisco Goya",
+  "year": "1814",
+  "medium": "Oil on canvas",
+  "q": "El Tres de Mayo, by Francisco de Goya, from Prado thin black margin",
+  "note": "A faceless firing squad, a man in a white shirt with his arms flung wide. There is no glory here: Goya painted war as slaughter, and modern protest art begins with this picture."
+ },
+ {
+  "id": "wanderer",
+  "era": "romanticism",
+  "title": "Wanderer above the Sea of Fog",
+  "artist": "Caspar David Friedrich",
+  "year": "c. 1818",
+  "medium": "Oil on canvas",
+  "q": "Caspar David Friedrich Wanderer above the sea of fog",
+  "note": "We see him from behind, so we stand where he stands, looking out at a world we can't fully see. Friedrich's lonely figures turn landscape into a mirror of the mind."
+ },
+ {
+  "id": "raft-medusa",
+  "era": "romanticism",
+  "title": "The Raft of the Medusa",
+  "artist": "Théodore Géricault",
+  "year": "1818–1819",
+  "medium": "Oil on canvas",
+  "q": "JEAN LOUIS THÉODORE GÉRICAULT La Balsa de la Medusa Museo del Louvre",
+  "note": "Survivors of a real shipwreck, abandoned by their officers, wave at a ship on the horizon. Géricault studied corpses and interviewed survivors; the scandal was as much political as artistic."
+ },
+ {
+  "id": "friedrich-sea-of-ice",
+  "era": "romanticism",
+  "title": "The Sea of Ice",
+  "artist": "Caspar David Friedrich",
+  "year": "1823–1824",
+  "medium": "Oil on canvas",
+  "q": "Caspar David Friedrich Das Eismeer Hamburger Kunsthalle",
+  "note": "Slabs of ice pile up like a tomb; look closely and you can find the stern of a crushed ship. Nature here is indifferent and enormous: the sublime."
+ },
+ {
+  "id": "liberty-leading",
+  "era": "romanticism",
+  "title": "Liberty Leading the People",
+  "artist": "Eugène Delacroix",
+  "year": "1830",
+  "medium": "Oil on canvas",
+  "q": "Eugène Delacroix La liberté guidant le peuple",
+  "note": "Liberty, part goddess and part street fighter, climbs over the dead with the tricolour flag. Delacroix painted the July Revolution the year it happened, and put himself in it, wearing the top hat."
+ },
+ {
+  "id": "fighting-temeraire",
+  "era": "romanticism",
+  "title": "The Fighting Temeraire",
+  "artist": "J. M. W. Turner",
+  "year": "1839",
+  "medium": "Oil on canvas",
+  "q": "The Fighting Temeraire tugged to her last berth to be broken up Turner National Gallery",
+  "note": "A ghostly old warship from the Battle of Trafalgar is towed to the scrapyard by a squat black steam tug, under a blazing sunset. The age of sail ends; the age of steam begins."
+ },
+ {
+  "id": "impression-sunrise",
+  "era": "impressionism",
+  "title": "Impression, Sunrise",
+  "artist": "Claude Monet",
+  "year": "1872",
+  "medium": "Oil on canvas",
+  "q": "Monet Impression, Sunrise",
+  "note": "Le Havre harbour in morning haze, with an orange sun and a few quick strokes on the water. A mocking critic took the title and called the whole group 'Impressionists'. The name stuck."
+ },
+ {
+  "id": "degas-ballet",
+  "era": "impressionism",
+  "title": "The Ballet Class",
+  "artist": "Edgar Degas",
+  "year": "1874",
+  "medium": "Oil on canvas",
+  "q": "Edgar Degas The Ballet Class Musée d'Orsay",
+  "note": "Dancers scratch, stretch, yawn and fix their sashes while the old ballet master talks. Degas cared about the backstage hours, the work behind the beauty."
+ },
+ {
+  "id": "moulin-galette",
+  "era": "impressionism",
+  "title": "Bal du moulin de la Galette",
+  "artist": "Pierre-Auguste Renoir",
+  "year": "1876",
+  "medium": "Oil on canvas",
+  "q": "Pierre-Auguste Renoir Bal du moulin de la Galette Musée d'Orsay",
+  "note": "A Sunday dance in Montmartre, with sunlight falling through leaves in dabs of colour on hats and jackets. Renoir paints happiness as dappled light."
+ },
+ {
+  "id": "gare-saint-lazare",
+  "era": "impressionism",
+  "title": "Arrival of the Normandy Train, Gare Saint-Lazare",
+  "artist": "Claude Monet",
+  "year": "1877",
+  "medium": "Oil on canvas",
+  "q": "Claude Monet Arrival of the Normandy Train Gare Saint-Lazare Art Institute",
+  "note": "Monet asked the station master to hold the trains so he could paint the steam. A railway station, the most modern thing in Paris, became as worthy of painting as a cathedral."
+ },
+ {
+  "id": "paris-rainy-day",
+  "era": "impressionism",
+  "title": "Paris Street; Rainy Day",
+  "artist": "Gustave Caillebotte",
+  "year": "1877",
+  "medium": "Oil on canvas",
+  "q": "Gustave Caillebotte Paris Street; Rainy Day Art Institute of Chicago",
+  "note": "Haussmann's new boulevards, wet cobbles, matching umbrellas. The couple walking toward us almost collides with the frame: modern city life as cool, sharp and strangely lonely."
+ },
+ {
+  "id": "water-lilies",
+  "era": "impressionism",
+  "title": "Water Lilies",
+  "artist": "Claude Monet",
+  "year": "1906",
+  "medium": "Oil on canvas",
+  "q": "File:Claude Monet - Water Lilies - 1906, Ryerson.jpg",
+  "note": "No horizon, no shore, just the surface of the pond, the flowers and reflected sky mixed together. Monet painted his garden pond about 250 times in his last thirty years."
+ },
+ {
+  "id": "grande-jatte",
+  "era": "post-impressionism",
+  "title": "A Sunday on La Grande Jatte",
+  "artist": "Georges Seurat",
+  "year": "1884–1886",
+  "medium": "Oil on canvas",
+  "q": "A Sunday on La Grande Jatte, Georges Seurat, 1884",
+  "note": "Thousands of small dots of pure colour that your eye mixes from a distance. Seurat took the Impressionists' fleeting light and froze it into something calm, scientific and strangely still."
+ },
+ {
+  "id": "sunflowers",
+  "era": "post-impressionism",
+  "title": "Sunflowers",
+  "artist": "Vincent van Gogh",
+  "year": "1888",
+  "medium": "Oil on canvas",
+  "q": "Vincent Willem van Gogh 127",
+  "note": "Painted to decorate a room for Gauguin's visit to Arles. Yellow on yellow, flowers at every stage from full bloom to seed: a still life about life and time."
+ },
+ {
+  "id": "starry-night",
+  "era": "post-impressionism",
+  "title": "The Starry Night",
+  "artist": "Vincent van Gogh",
+  "year": "1889",
+  "medium": "Oil on canvas",
+  "q": "Van Gogh Starry Night MoMA 1889",
+  "note": "Painted from memory in the asylum at Saint-Rémy. The sky churns, the cypress flickers like a flame, and the village sleeps. Van Gogh thought it a failure."
+ },
+ {
+  "id": "card-players",
+  "era": "post-impressionism",
+  "title": "The Card Players",
+  "artist": "Paul Cézanne",
+  "year": "1894–1895",
+  "medium": "Oil on canvas",
+  "q": "Les Joueurs de cartes, par Paul Cézanne Musée d'Orsay",
+  "note": "Two farmhands absorbed in their game, as solid and silent as monuments. Cézanne built people the way he built mountains: out of planes of colour."
+ },
+ {
+  "id": "where-do-we-come-from",
+  "era": "post-impressionism",
+  "title": "Where Do We Come From? What Are We? Where Are We Going?",
+  "artist": "Paul Gauguin",
+  "year": "1897–1898",
+  "medium": "Oil on canvas",
+  "q": "Paul Gauguin Where Do We Come From What Are We Where Are We Going Boston",
+  "note": "Read it right to left, from a baby to an old woman. Gauguin meant it as his final testament: a dream of Tahiti as paradise, painted by a European who brought his own myths with him."
+ },
+ {
+  "id": "mont-sainte-victoire",
+  "era": "post-impressionism",
+  "title": "Mont Sainte-Victoire",
+  "artist": "Paul Cézanne",
+  "year": "1904",
+  "medium": "Oil on canvas",
+  "q": "Mont Sainte-Victoire Cézanne 1904 Philadelphia Museum",
+  "note": "Cézanne painted this mountain over 60 times. Here it is built from blocks of colour that sit as firmly on the surface as in space, and Cubism grows out of pictures like this."
+ },
+ {
+  "id": "the-scream",
+  "era": "modernism",
+  "title": "The Scream",
+  "artist": "Edvard Munch",
+  "year": "1893",
+  "medium": "Tempera and pastel on cardboard",
+  "q": "Edvard Munch, 1893, The Scream, oil, tempera and pastel on cardboard",
+  "note": "Munch wrote that he felt 'an infinite scream passing through nature'. The figure isn't screaming; it's covering its ears. Modern anxiety gets its icon."
+ },
+ {
+  "id": "the-kiss",
+  "era": "modernism",
+  "title": "The Kiss",
+  "artist": "Gustav Klimt",
+  "year": "1907–1908",
+  "medium": "Oil and gold leaf on canvas",
+  "q": "The Kiss - Gustav Klimt - Google Cultural Institute",
+  "note": "Two lovers wrapped in a single golden cloak at the edge of a flower meadow. His robe is all rectangles, hers is circles. Byzantine gold returns to Vienna."
+ },
+ {
+  "id": "composition-vii",
+  "era": "modernism",
+  "title": "Composition VII",
+  "artist": "Wassily Kandinsky",
+  "year": "1913",
+  "medium": "Oil on canvas",
+  "q": "Vassily Kandinsky, 1913 - Composition 7",
+  "note": "Kandinsky believed colour could work like music, striking the soul directly. Here pictures of the Flood and the Last Judgement dissolve into pure colour and line, one of the first great abstract paintings."
+ },
+ {
+  "id": "blue-horse",
+  "era": "modernism",
+  "title": "Blue Horse I",
+  "artist": "Franz Marc",
+  "year": "1911",
+  "medium": "Oil on canvas",
+  "q": "Franz Marc Blaues Pferd I Lenbachhaus",
+  "note": "For Marc, blue was the colour of the spiritual and the masculine, and animals were purer than people. He was killed at Verdun five years later, aged 36."
+ },
+ {
+  "id": "black-square",
+  "era": "modernism",
+  "title": "Black Square",
+  "artist": "Kazimir Malevich",
+  "year": "1915",
+  "medium": "Oil on linen",
+  "q": "Kazimir Malevich, 1915, Black Suprematic Square, oil on linen canvas, Tretyakov",
+  "note": "Hung high in a corner of the room, where Russian homes placed an icon. Malevich called it 'zero of form': the end of painting as a window, and a new beginning."
+ },
+ {
+  "id": "mondrian-composition",
+  "era": "modernism",
+  "title": "Composition with Red, Blue and Yellow",
+  "artist": "Piet Mondrian",
+  "year": "1930",
+  "medium": "Oil on canvas",
+  "q": "Piet Mondriaan, 1930 - Mondrian Composition II in Red, Blue, and Yellow",
+  "note": "Black lines, white planes and three primary colours, balanced with surprising tension. Mondrian wanted a universal harmony, and found his way into fashion, posters and architecture."
+ }
+]

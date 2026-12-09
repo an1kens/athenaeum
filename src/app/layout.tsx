@@ -1,18 +1,12 @@
-import type { Metadata } from "next";
-import {
-  Cormorant_Garamond,
-  Source_Serif_4,
-  DM_Sans,
-} from "next/font/google";
+import type { Metadata, Viewport } from "next";
+import { Cormorant_Garamond, Source_Serif_4, DM_Sans } from "next/font/google";
 import "./globals.css";
-import { Navbar } from "@/components/layout/navbar";
-import { Footer } from "@/components/layout/footer";
-import { CustomCursor } from "@/components/layout/custom-cursor";
 
 const cormorant = Cormorant_Garamond({
   subsets: ["latin"],
   variable: "--font-cormorant",
   weight: ["300", "400", "500", "600"],
+  style: ["normal", "italic"],
   display: "swap",
 });
 
@@ -30,42 +24,26 @@ const dmSans = DM_Sans({
 
 export const metadata: Metadata = {
   title: {
-    default: "Athenæum — Art History as Story",
-    template: "%s | Athenæum",
+    default: "Athenæum: a museum of art history",
+    template: "%s · Athenæum",
   },
   description:
-    "Seminar-level art history—visual analysis, comparative thinking, scholarship, and exercises that teach how to think about art, not fun facts.",
-  keywords: [
-    "art history",
-    "museum",
-    "renaissance",
-    "impressionism",
-    "humanities",
-  ],
+    "Walk into a museum of art history: four wings, twelve rooms, and 63 masterpieces hung on gallery walls you can glide through.",
   openGraph: {
-    title: "Athenæum — Art History as Story",
-    description:
-      "Walk through civilization in pigment, stone, and light.",
+    title: "Athenæum",
+    description: "A museum of art history you can walk through, from Lascaux to the present.",
     type: "website",
   },
 };
 
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
+export const viewport: Viewport = {
+  themeColor: "#1c1917",
+};
+
+export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html
-      lang="en"
-      className={`${cormorant.variable} ${sourceSerif.variable} ${dmSans.variable}`}
-    >
-      <body className="min-h-screen font-serif">
-        <CustomCursor />
-        <Navbar />
-        <main>{children}</main>
-        <Footer />
-      </body>
+    <html lang="en" className={`${cormorant.variable} ${sourceSerif.variable} ${dmSans.variable}`}>
+      <body className="min-h-screen font-serif">{children}</body>
     </html>
   );
 }

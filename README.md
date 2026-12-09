@@ -1,60 +1,33 @@
 # Athenæum
 
-An immersive, editorial-style art history learning experience—dark academia meets the museum at night.
+A museum of art history you can walk through.
 
-## Stack
+- **The entrance:** a night-time temple facade. Open the bronze doors to go in.
+- **The Great Hall:** four wings, with a floor plan of all twelve rooms.
+- **The wings:** each holds three rooms, in order from Lascaux to the present.
+- **The rooms:** 3D galleries built with three.js. Paintings hang on lit walls with labels. Glide from one to the next with the arrow keys, scroll, swipe or a click, then open **Look closer** for notes, numbered details and things to try. A doorway at the end of each room leads to the next.
 
-- **Next.js 15** (App Router)
-- **TypeScript**
-- **Tailwind CSS v4**
-- **Framer Motion**
-- **shadcn/ui**-style components (Radix primitives)
-- **next/font** — Cormorant Garamond, Source Serif 4, DM Sans
+The last room, Contemporary, hangs empty frames: art made after 1970 is still in copyright, so its labels describe what would be there.
 
-## Getting started
+## Run it
 
 ```bash
-cd ~/Projects/athenaeum
 npm install
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000).
+## Build for GitHub Pages
 
-## Structure
-
+```bash
+PAGES_BASE_PATH=/athenaeum npm run build   # static site in out/
 ```
-src/
-├── app/              # Routes & layouts
-├── components/
-│   ├── home/         # Landing sections
-│   ├── era/          # Era page template
-│   ├── artist/       # Artist profiles
-│   ├── interactive/  # Compare, train eye, guide
-│   ├── journey/      # Chronological curriculum
-│   ├── layout/       # Nav, footer, cursor
-│   ├── shared/       # Reusable blocks
-│   └── ui/           # Design system primitives
-└── lib/
-    ├── data/         # Eras, artists, exercises (seed content)
-    └── types.ts
-```
-
-## Features
-
-- Cinematic homepage with parallax hero, animated timeline, featured movements & artists
-- 12 chronological era pages with atmosphere, context, artworks, analysis, prompts
-- 8 immersive artist profiles
-- **Compare Two Paintings** — slider comparison
-- **Train Your Eye** — step-by-step looking exercises
-- **How to Look at Art** — interactive guide
-- Zoomable artworks, skeleton loaders, custom cursor (desktop)
-- SEO metadata & static generation for era/artist routes
 
 ## Images
 
-Artwork images load from [Wikimedia Commons](https://commons.wikimedia.org) (educational use). Configure additional hosts in `next.config.ts`.
+The 63 artworks are public-domain images from Wikimedia Commons, stored in `public/art/` (with small versions in `public/art/thumbs/`). The collection is listed in `src/lib/gallery/works.json`. To fetch or refresh an image:
 
-## License
+```bash
+node scripts/fetch-art.mjs <id>
+```
 
-Educational project. Respect museum and Wikimedia attribution for images.
+This updates `src/lib/gallery/credits.json`, and the credits page lists the source and licence of every image.
