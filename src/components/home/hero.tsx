@@ -29,8 +29,8 @@ export function Hero() {
           fill
           priority
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-charcoal via-charcoal/70 to-charcoal/30" />
-        <div className="absolute inset-0 bg-gradient-to-r from-charcoal/80 via-transparent to-charcoal/40" />
+        <div className="absolute inset-0 bg-gradient-to-t from-charcoal/95 via-charcoal/40 to-transparent" />
+        <div className="absolute inset-0 bg-gradient-to-r from-charcoal/50 via-transparent to-charcoal/25" />
       </motion.div>
 
       <motion.div

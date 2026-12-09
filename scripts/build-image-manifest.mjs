@@ -7,6 +7,10 @@ import { writeFileSync } from "fs";
 /** Logical key → exact Commons File: page title (without "File:" prefix) */
 const FILES = {
   "lascaux-hall-of-bulls": "Lascaux painting.jpg",
+  "great-sphinx": "Great Sphinx of Giza - 20080716a.jpg",
+  "narmer-palette": "Narmer Palette.jpg",
+  "parthenon-west": "Parthenon from west.jpg",
+  "guernica": "Guernica.jpg",
   "venus-de-milo": "Venus de Milo Louvre Ma399 n4.jpg",
   "ghent-altarpiece-closed": "Ghent Altarpiece (closed, after restoration).jpg",
   "mona-lisa": "Mona Lisa, by Leonardo da Vinci, from C2RMF retouched.jpg",

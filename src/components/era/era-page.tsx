@@ -6,6 +6,7 @@ import type { Era } from "@/lib/types";
 import { getAdjacentEras } from "@/lib/data/eras";
 import { SectionHeading } from "@/components/shared/section-heading";
 import { EraDepthSections } from "@/components/era/era-depth-sections";
+import { EraArtworkGallery } from "@/components/era/era-artwork-gallery";
 import { ArtworkDeepAnalysisSection } from "@/components/era/artwork-deep-analysis";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { ArrowLeft, ArrowRight } from "lucide-react";
@@ -91,10 +92,33 @@ export function EraPageContent({ era }: EraPageProps) {
       {/* Opening atmosphere + quote */}
       <section className="mx-auto max-w-7xl px-6 py-24 lg:px-10 lg:py-32">
         <SectionHeading eyebrow="Atmosphere" title="Historical weather" />
-        <p className="mt-10 max-w-3xl text-xl leading-relaxed text-beige/90 md:text-2xl md:leading-relaxed">
-          {era.atmosphere}
-        </p>
-        <blockquote className="mt-16 border-l border-gold/50 pl-8">
+        <div className="mt-12 grid gap-10 lg:grid-cols-2 lg:items-start lg:gap-16">
+          <p className="text-xl leading-relaxed text-beige/90 md:text-2xl md:leading-relaxed">
+            {era.atmosphere}
+          </p>
+          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-1 lg:sticky lg:top-28">
+            {era.artworks.slice(0, 2).map((work) => (
+              <figure
+                key={work.id}
+                className="art-frame relative aspect-[4/5] min-h-[240px] overflow-hidden"
+              >
+                <RemoteImage
+                  src={work.image}
+                  alt={work.title}
+                  fill
+                  className="object-cover"
+                />
+                <figcaption className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-charcoal/95 to-transparent px-6 py-5">
+                  <p className="font-display text-lg text-ivory">{work.title}</p>
+                  <p className="editorial-caption mt-1 text-beige/70">
+                    {work.artist} · {work.year}
+                  </p>
+                </figcaption>
+              </figure>
+            ))}
+          </div>
+        </div>
+        <blockquote className="mt-16 border-l border-gold/50 pl-8 lg:max-w-3xl">
           <p className="font-display text-2xl italic text-ivory md:text-3xl">
             &ldquo;{era.quote.text}&rdquo;
           </p>
@@ -103,6 +127,8 @@ export function EraPageContent({ era }: EraPageProps) {
           </cite>
         </blockquote>
       </section>
+
+      <EraArtworkGallery artworks={era.artworks} />
 
       {/* Full historical atmosphere + philosophy + comparisons + seminar + reading + essays */}
       <EraDepthSections era={era} />
@@ -225,14 +251,26 @@ export function EraPageContent({ era }: EraPageProps) {
         <section className="bg-brown-deep/50 py-24">
           <div className="mx-auto max-w-7xl px-6 lg:px-10">
             <SectionHeading eyebrow="Masters" title="Artists of this era" />
-            <div className="mt-12 flex flex-wrap gap-4">
+            <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
               {eraArtists.map((a) => (
                 <Link
                   key={a.slug}
                   href={`/artists/${a.slug}`}
-                  className="glass px-6 py-4 transition-colors hover:border-gold/40"
+                  className="group art-frame overflow-hidden"
                 >
-                  <span className="font-display text-xl text-ivory">{a.name}</span>
+                  <div className="relative aspect-[3/4]">
+                    <RemoteImage
+                      src={a.portraitImage}
+                      alt={a.name}
+                      fill
+                      className="object-cover transition-transform duration-700 group-hover:scale-105"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-charcoal via-charcoal/20 to-transparent" />
+                    <div className="absolute inset-x-0 bottom-0 p-4">
+                      <span className="font-display text-xl text-ivory">{a.name}</span>
+                      <p className="editorial-caption mt-1 text-gold/80">{a.movement}</p>
+                    </div>
+                  </div>
                 </Link>
               ))}
             </div>
@@ -252,15 +290,24 @@ export function EraPageContent({ era }: EraPageProps) {
 
       {/* Navigation */}
       <nav className="border-t border-ivory/10 py-16">
-        <div className="mx-auto flex max-w-7xl justify-between px-6 lg:px-10">
+        <div className="mx-auto flex max-w-7xl justify-between gap-6 px-6 lg:px-10">
           {prev ? (
             <Link
               href={`/eras/${prev.slug}`}
-              className="group flex items-center gap-3 text-beige/80 hover:text-gold"
+              className="group flex max-w-[45%] items-center gap-4 text-beige/80 hover:text-gold"
             >
-              <ArrowLeft size={18} />
-              <div>
-                <p className="editorial-caption">Previous</p>
+              <div className="relative hidden h-20 w-28 shrink-0 overflow-hidden art-frame sm:block">
+                <RemoteImage
+                  src={prev.heroImage}
+                  alt=""
+                  fill
+                  className="object-cover transition-transform duration-500 group-hover:scale-105"
+                />
+              </div>
+              <div className="min-w-0">
+                <p className="editorial-caption flex items-center gap-2">
+                  <ArrowLeft size={14} /> Previous
+                </p>
                 <p className="font-display text-xl text-ivory group-hover:text-gold">
                   {prev.title}
                 </p>
@@ -272,15 +319,24 @@ export function EraPageContent({ era }: EraPageProps) {
           {next ? (
             <Link
               href={`/eras/${next.slug}`}
-              className="group flex items-center gap-3 text-right text-beige/80 hover:text-gold"
+              className="group flex max-w-[45%] items-center gap-4 text-right text-beige/80 hover:text-gold"
             >
-              <div>
-                <p className="editorial-caption">Next</p>
+              <div className="min-w-0">
+                <p className="editorial-caption flex items-center justify-end gap-2">
+                  Next <ArrowRight size={14} />
+                </p>
                 <p className="font-display text-xl text-ivory group-hover:text-gold">
                   {next.title}
                 </p>
               </div>
-              <ArrowRight size={18} />
+              <div className="relative hidden h-20 w-28 shrink-0 overflow-hidden art-frame sm:block">
+                <RemoteImage
+                  src={next.heroImage}
+                  alt=""
+                  fill
+                  className="object-cover transition-transform duration-500 group-hover:scale-105"
+                />
+              </div>
             </Link>
           ) : (
             <div />

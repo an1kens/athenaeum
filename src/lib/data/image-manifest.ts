@@ -4,6 +4,22 @@ export const imageManifest = {
     "title": "Lascaux painting.jpg",
     "direct": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Lascaux_painting.jpg"
   },
+  "great-sphinx": {
+    "title": "Great Sphinx of Giza - 20080716a.jpg",
+    "direct": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Great_Sphinx_of_Giza_-_20080716a.jpg"
+  },
+  "narmer-palette": {
+    "title": "Narmer Palette.jpg",
+    "direct": "https://upload.wikimedia.org/wikipedia/commons/b/be/Narmer_Palette.jpg"
+  },
+  "parthenon-west": {
+    "title": "Parthenon from west.jpg",
+    "direct": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Parthenon_from_west.jpg"
+  },
+  "guernica": {
+    "title": "Guernica.jpg",
+    "direct": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Guernica.jpg"
+  },
   "venus-de-milo": {
     "title": "Venus de Milo Louvre Ma399 n4.jpg",
     "direct": "https://upload.wikimedia.org/wikipedia/commons/2/21/Venus_de_Milo_Louvre_Ma399_n4.jpg"
@@ -157,7 +173,7 @@ export const imageManifest = {
     "direct": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Guernica.jpg"
   },
   "picasso-demoiselles-detail": {
-    "title": "Guernica.jpg",
+    "title": "Guernica (detail).jpg",
     "direct": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Guernica.jpg"
   },
   "yayoi-kusama": {

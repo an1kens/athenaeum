@@ -1,6 +1,25 @@
 import { artImage } from "@/lib/wikimedia";
+import type { ImageKey } from "@/lib/data/image-manifest";
 import type { Era } from "@/lib/types";
 import { getEraDepth, mergeArtworkAnalysis } from "@/lib/data/depth";
+
+function aw(
+  id: string,
+  title: string,
+  year: string,
+  artist: string,
+  key: ImageKey,
+  analysis: string
+) {
+  return {
+    id,
+    title,
+    year,
+    artist,
+    image: artImage(key, 800),
+    analysis,
+  };
+}
 
 const baseEras: Omit<Era, "depth">[] = [
   {
@@ -36,16 +55,30 @@ const baseEras: Omit<Era, "depth">[] = [
       "Every later tradition stands on these foundations: the human figure as ideal, narrative in sequence, art as immortality.",
     artists: ["Unknown cave painters", "Phidias (classical bridge)", "Egyptian master sculptors"],
     artworks: [
-      {
-        id: "lascaux",
-        title: "Hall of Bulls",
-        year: "c. 17,000 BCE",
-        artist: "Unknown",
-        image:
-          artImage("lascaux-hall-of-bulls", 800),
-        analysis:
-          "Overlapping contours suggest movement through time—an early cinema of the hunt.",
-      },
+      aw(
+        "lascaux",
+        "Hall of Bulls",
+        "c. 17,000 BCE",
+        "Unknown",
+        "lascaux-hall-of-bulls",
+        "Overlapping contours suggest movement through time—an early cinema of the hunt."
+      ),
+      aw(
+        "narmer-palette",
+        "Narmer Palette",
+        "c. 3100 BCE",
+        "Unknown",
+        "narmer-palette",
+        "Registers of conquest and ritual—one of the earliest pictorial histories of kingship."
+      ),
+      aw(
+        "great-sphinx",
+        "Great Sphinx of Giza",
+        "c. 2558 BCE",
+        "Unknown",
+        "great-sphinx",
+        "Colossal hybrid of lion and pharaoh—scale itself becomes theology."
+      ),
     ],
     visualAnalysis: [
       {
@@ -95,15 +128,30 @@ const baseEras: Omit<Era, "depth">[] = [
     whyItMattered: "The Renaissance will call this rebirth; modern museums will call it standard.",
     artists: ["Phidias", "Polykleitos", "Apelles (legend)", "Praxiteles"],
     artworks: [
-      {
-        id: "venus-milo",
-        title: "Venus de Milo",
-        year: "c. 130 BCE",
-        artist: "Alexandros of Antioch",
-        image:
-          artImage("venus-de-milo", 800),
-        analysis: "S-curve rhythm; missing arms invite the viewer to complete narrative.",
-      },
+      aw(
+        "venus-milo",
+        "Venus de Milo",
+        "c. 130 BCE",
+        "Alexandros of Antioch",
+        "venus-de-milo",
+        "S-curve rhythm; missing arms invite the viewer to complete narrative."
+      ),
+      aw(
+        "parthenon",
+        "The Parthenon",
+        "447 BCE",
+        "Ictinus & Callicrates",
+        "parthenon-west",
+        "Doric order as civic mathematics—architecture teaches proportion before painting does."
+      ),
+      aw(
+        "vitruvian-man",
+        "Vitruvian Man",
+        "c. 1490",
+        "Leonardo da Vinci (after classical ideals)",
+        "vitruvian-man",
+        "Circle and square map the body to cosmos—human measure becomes universal law."
+      ),
     ],
     visualAnalysis: [
       { title: "Contrapposto", observation: "Weight shift animates stone into lived body." },
@@ -144,15 +192,30 @@ const baseEras: Omit<Era, "depth">[] = [
     whyItMattered: "Perspective and humanism will rebel—but medieval abstraction trains the eye to read symbol.",
     artists: ["Giotto", "Hildegard of Bingen (vision)", "Anonymous illuminators"],
     artworks: [
-      {
-        id: "gent-altarpiece",
-        title: "Ghent Altarpiece (exterior)",
-        year: "1432",
-        artist: "Jan van Eyck",
-        image:
-          artImage("ghent-altarpiece-closed", 800),
-        analysis: "Oil glaze achieves jewel-like verisimilitude—medieval devotion meets optical modernity.",
-      },
+      aw(
+        "gent-altarpiece",
+        "Ghent Altarpiece (exterior)",
+        "1432",
+        "Jan van Eyck",
+        "ghent-altarpiece-closed",
+        "Oil glaze achieves jewel-like verisimilitude—medieval devotion meets optical modernity."
+      ),
+      aw(
+        "last-supper",
+        "The Last Supper",
+        "c. 1495–1498",
+        "Leonardo da Vinci",
+        "last-supper",
+        "Fresco drama at the threshold of Renaissance psychology—gesture becomes argument."
+      ),
+      aw(
+        "creation-adam",
+        "Creation of Adam",
+        "1512",
+        "Michelangelo",
+        "michelangelo-creation-adam",
+        "Sacred charge between fingers—medieval awe carried into muscular humanism."
+      ),
     ],
     visualAnalysis: [
       { title: "Gold Ground", observation: "Denies recession to privilege sacred presence over room." },
@@ -193,15 +256,38 @@ const baseEras: Omit<Era, "depth">[] = [
     whyItMattered: "The modern artist-as-genius is born; observation becomes moral duty.",
     artists: ["Leonardo da Vinci", "Michelangelo", "Raphael", "Botticelli"],
     artworks: [
-      {
-        id: "mona-lisa",
-        title: "Mona Lisa",
-        year: "c. 1503–1519",
-        artist: "Leonardo da Vinci",
-        image:
-          artImage("mona-lisa", 800),
-        analysis: "Sfumato dissolves edges—psychology emerges where contour once declared certainty.",
-      },
+      aw(
+        "mona-lisa",
+        "Mona Lisa",
+        "c. 1503–1519",
+        "Leonardo da Vinci",
+        "mona-lisa",
+        "Sfumato dissolves edges—psychology emerges where contour once declared certainty."
+      ),
+      aw(
+        "vitruvian-man",
+        "Vitruvian Man",
+        "c. 1490",
+        "Leonardo da Vinci",
+        "vitruvian-man",
+        "Proportion as science—drawing and anatomy fuse into a new artist-intellectual."
+      ),
+      aw(
+        "creation-adam",
+        "Creation of Adam",
+        "1512",
+        "Michelangelo",
+        "michelangelo-creation-adam",
+        "The body as theological argument—muscle and spirit share one breath."
+      ),
+      aw(
+        "last-supper",
+        "The Last Supper",
+        "c. 1495–1498",
+        "Leonardo da Vinci",
+        "last-supper",
+        "Perspective stages revelation—each apostle reacts like a separate psychology."
+      ),
     ],
     visualAnalysis: [
       { title: "Perspective", observation: "Orthogonals train the viewer to stand as sovereign observer." },
@@ -243,15 +329,38 @@ const baseEras: Omit<Era, "depth">[] = [
     whyItMattered: "Cinema's grammar of light and cut begins here.",
     artists: ["Caravaggio", "Bernini", "Rembrandt", "Velázquez"],
     artworks: [
-      {
-        id: "calling-matthew",
-        title: "The Calling of Saint Matthew",
-        year: "1599–1600",
-        artist: "Caravaggio",
-        image:
-          artImage("calling-of-saint-matthew", 800),
-        analysis: "A beam of light chooses one dirty hand among many—grace as spotlight.",
-      },
+      aw(
+        "calling-matthew",
+        "The Calling of Saint Matthew",
+        "1599–1600",
+        "Caravaggio",
+        "calling-of-saint-matthew",
+        "A beam of light chooses one dirty hand among many—grace as spotlight."
+      ),
+      aw(
+        "judith-holofernes",
+        "Judith Beheading Holofernes",
+        "c. 1598–1599",
+        "Caravaggio",
+        "judith-beheading-holofernes",
+        "Violence lit like theater—virtue and horror share the same chiaroscuro."
+      ),
+      aw(
+        "caravaggio-fruit",
+        "Basket of Fruit",
+        "c. 1595",
+        "Caravaggio",
+        "caravaggio-basket-of-fruit",
+        "Still life with decay—Baroque honesty about time written into bruised skin."
+      ),
+      aw(
+        "caravaggio-portrait",
+        "Portrait of Caravaggio",
+        "c. 1621",
+        "Ottavio Leoni",
+        "caravaggio-portrait-leoni",
+        "The outlaw genius as face—reputation becomes part of the medium."
+      ),
     ],
     visualAnalysis: [
       { title: "Tenebrism", observation: "Darkness is not absence but pressure around revelation." },
@@ -293,15 +402,30 @@ const baseEras: Omit<Era, "depth">[] = [
     whyItMattered: "Modern fashion illustration and interior design owe debts to Rococo line.",
     artists: ["François Boucher", "Jean-Honoré Fragonard", "Antoine Watteau"],
     artworks: [
-      {
-        id: "swing",
-        title: "The Swing",
-        year: "1767",
-        artist: "Jean-Honoré Fragonard",
-        image:
-          artImage("fragonard-the-swing", 800),
-        analysis: "Glance and voyeurism choreographed in foliage—desire as game with rules.",
-      },
+      aw(
+        "swing",
+        "The Swing",
+        "1767",
+        "Jean-Honoré Fragonard",
+        "fragonard-the-swing",
+        "Glance and voyeurism choreographed in foliage—desire as game with rules."
+      ),
+      aw(
+        "boucher-venus",
+        "The Toilet of Venus",
+        "1751",
+        "François Boucher",
+        "boucher-toilet-of-venus",
+        "Porcelain flesh and silk myth—pleasure painted as harmless paradise."
+      ),
+      aw(
+        "liberty-leading",
+        "Liberty Leading the People",
+        "1830",
+        "Eugène Delacroix",
+        "liberty-leading-the-people",
+        "Rococo charm gives way to Romantic storm—desire learns politics."
+      ),
     ],
     visualAnalysis: [
       { title: "S-curve", observation: "Rococo line ripples like silk; composition seduces more than commands." },
@@ -342,15 +466,30 @@ const baseEras: Omit<Era, "depth">[] = [
     whyItMattered: "Public art learns to instruct citizens; museums institutionalize the classical canon.",
     artists: ["Jacques-Louis David", "Jean-Auguste-Dominique Ingres", "Antonio Canova"],
     artworks: [
-      {
-        id: "oath-horatii",
-        title: "Oath of the Horatii",
-        year: "1784",
-        artist: "Jacques-Louis David",
-        image:
-          artImage("david-oath-horatii", 1280),
-        analysis: "Three arches, three brothers, three swords—patriotism as geometry.",
-      },
+      aw(
+        "oath-horatii",
+        "Oath of the Horatii",
+        "1784",
+        "Jacques-Louis David",
+        "david-oath-horatii",
+        "Three arches, three brothers, three swords—patriotism as geometry."
+      ),
+      aw(
+        "tennis-court-oath",
+        "The Tennis Court Oath",
+        "1791",
+        "Jacques-Louis David",
+        "david-tennis-court-oath",
+        "History staged as frieze—revolution writes itself in Roman costume."
+      ),
+      aw(
+        "wanderer",
+        "Wanderer above the Sea of Fog",
+        "c. 1818",
+        "Caspar David Friedrich",
+        "wanderer-above-sea-of-fog",
+        "Neoclassical clarity dissolves into Romantic solitude—the lone citizen before nature."
+      ),
     ],
     visualAnalysis: [
       { title: "Frieze composition", observation: "Figures align like relief sculpture—time paused for lesson." },
@@ -404,26 +543,38 @@ const baseEras: Omit<Era, "depth">[] = [
       "Théodore Géricault",
     ],
     artworks: [
-      {
-        id: "wanderer",
-        title: "Wanderer above the Sea of Fog",
-        year: "c. 1818",
-        artist: "Caspar David Friedrich",
-        image:
-          artImage("wanderer-above-sea-of-fog", 1280),
-        analysis:
-          "Back turned, we project ourselves into the coat. Fog erases the world—identity is only stance and silhouette.",
-      },
-      {
-        id: "liberty-leading",
-        title: "Liberty Leading the People",
-        year: "1830",
-        artist: "Eugène Delacroix",
-        image:
-          artImage("liberty-leading-the-people", 1280),
-        analysis:
-          "Allegory runs through gun smoke—romantic history painting where revolution wears bare breasts and bayonets.",
-      },
+      aw(
+        "wanderer",
+        "Wanderer above the Sea of Fog",
+        "c. 1818",
+        "Caspar David Friedrich",
+        "wanderer-above-sea-of-fog",
+        "Back turned, we project ourselves into the coat. Fog erases the world—identity is only stance and silhouette."
+      ),
+      aw(
+        "liberty-leading",
+        "Liberty Leading the People",
+        "1830",
+        "Eugène Delacroix",
+        "liberty-leading-the-people",
+        "Allegory runs through gun smoke—romantic history painting where revolution wears bare breasts and bayonets."
+      ),
+      aw(
+        "death-sardanapalus",
+        "The Death of Sardanapalus",
+        "1827",
+        "Eugène Delacroix",
+        "death-of-sardanapalus",
+        "Orientalist fever and catastrophe—color as delirium, not decoration."
+      ),
+      aw(
+        "friedrich-sea-of-ice",
+        "The Sea of Ice",
+        "1823–1824",
+        "Caspar David Friedrich",
+        "friedrich-sea-of-ice",
+        "Shipwreck frozen into altar—nature as sublime judge without human witness."
+      ),
     ],
     visualAnalysis: [
       {
@@ -493,26 +644,46 @@ const baseEras: Omit<Era, "depth">[] = [
       "The door to abstraction opens—if light is the subject, form can dissolve. Every smartphone photo filter owes a debt here.",
     artists: ["Claude Monet", "Edgar Degas", "Berthe Morisot", "Pierre-Auguste Renoir"],
     artworks: [
-      {
-        id: "impression-sunrise",
-        title: "Impression, Sunrise",
-        year: "1872",
-        artist: "Claude Monet",
-        image:
-          artImage("monet-impression-sunrise", 1280),
-        analysis:
-          "Orange sun reflected in violet water—naming a movement with a sketch that refuses finish.",
-      },
-      {
-        id: "water-lilies",
-        title: "Water Lilies",
-        year: "1919",
-        artist: "Claude Monet",
-        image:
-          artImage("monet-water-lilies-1906", 1280),
-        analysis:
-          "Surface and depth trade places—no horizon, only immersion. Grief and cataracts tint the late works.",
-      },
+      aw(
+        "impression-sunrise",
+        "Impression, Sunrise",
+        "1872",
+        "Claude Monet",
+        "monet-impression-sunrise",
+        "Orange sun reflected in violet water—naming a movement with a sketch that refuses finish."
+      ),
+      aw(
+        "water-lilies",
+        "Water Lilies",
+        "1919",
+        "Claude Monet",
+        "monet-water-lilies-1906",
+        "Surface and depth trade places—no horizon, only immersion. Grief and cataracts tint the late works."
+      ),
+      aw(
+        "gare-saint-lazare",
+        "Arrival of the Normandy Train",
+        "1877",
+        "Claude Monet",
+        "monet-gare-saint-lazare",
+        "Steam and iron dissolve into light—modern life as vibrating atmosphere."
+      ),
+      aw(
+        "degas-ballet",
+        "The Ballet Class",
+        "c. 1874",
+        "Edgar Degas",
+        "degas-ballet-class",
+        "Off-center cropping and rehearsal fatigue—modern vision treats the body as fact, not ideal."
+      ),
+      aw(
+        "degas-absinthe",
+        "L'Absinthe",
+        "1875–1876",
+        "Edgar Degas",
+        "degas-absinthe",
+        "Café isolation staged like a stage set—leisure reveals alienation."
+      ),
     ],
     visualAnalysis: [
       {
@@ -581,26 +752,46 @@ const baseEras: Omit<Era, "depth">[] = [
       "Cubism, Fauvism, Expressionism all claim lineage here. The 20th century's wars of form begin in these solitary rooms.",
     artists: ["Vincent van Gogh", "Paul Cézanne", "Paul Gauguin", "Georges Seurat"],
     artworks: [
-      {
-        id: "starry-night",
-        title: "The Starry Night",
-        year: "1889",
-        artist: "Vincent van Gogh",
-        image:
-          artImage("van-gogh-starry-night", 1280),
-        analysis:
-          "Cypress flames upward; village sleeps; sky churns like living tissue—painted from memory in the asylum, not plein air.",
-      },
-      {
-        id: "mont-sainte-victoire",
-        title: "Mont Sainte-Victoire",
-        year: "1904",
-        artist: "Paul Cézanne",
-        image:
-          artImage("cezanne-mont-sainte-victoire", 800),
-        analysis:
-          "Mountain built from facets—every brushstroke is both patch of color and brick in architecture of sight.",
-      },
+      aw(
+        "starry-night",
+        "The Starry Night",
+        "1889",
+        "Vincent van Gogh",
+        "van-gogh-starry-night",
+        "Cypress flames upward; village sleeps; sky churns like living tissue—painted from memory in the asylum, not plein air."
+      ),
+      aw(
+        "mont-sainte-victoire",
+        "Mont Sainte-Victoire",
+        "1904",
+        "Paul Cézanne",
+        "cezanne-mont-sainte-victoire",
+        "Mountain built from facets—every brushstroke is both patch of color and brick in architecture of sight."
+      ),
+      aw(
+        "sunflowers",
+        "Sunflowers",
+        "1888",
+        "Vincent van Gogh",
+        "van-gogh-sunflowers",
+        "Yellow as emotional temperature—still life becomes self-portrait without a face."
+      ),
+      aw(
+        "cezanne-apples",
+        "Still Life with Apples and Oranges",
+        "c. 1895–1900",
+        "Paul Cézanne",
+        "cezanne-apples-oranges",
+        "Table tilted toward vision—objects teach the painter how to build a world."
+      ),
+      aw(
+        "card-players",
+        "The Card Players",
+        "1894–1895",
+        "Paul Cézanne",
+        "cezanne-card-players",
+        "Peasant bodies as monuments—quiet geometry before Cubism."
+      ),
     ],
     visualAnalysis: [
       {
@@ -659,15 +850,38 @@ const baseEras: Omit<Era, "depth">[] = [
     whyItMattered: "Contemporary art's permission slip is signed here.",
     artists: ["Pablo Picasso", "Hilma af Klint", "Kazimir Malevich", "Frida Kahlo"],
     artworks: [
-      {
-        id: "demoiselles",
-        title: "Les Demoiselles d'Avignon",
-        year: "1907",
-        artist: "Pablo Picasso",
-        image:
-          artImage("picasso-demoiselles", 800),
-        analysis: "Masks confront the viewer—desire and violence collude in broken perspective.",
-      },
+      aw(
+        "guernica",
+        "Guernica",
+        "1937",
+        "Pablo Picasso",
+        "guernica",
+        "Monochrome scream—war translated into fractured bodies and electric light."
+      ),
+      aw(
+        "starry-night",
+        "The Starry Night",
+        "1889",
+        "Vincent van Gogh",
+        "van-gogh-starry-night",
+        "Expressionist inheritance—inner weather painted as public fact."
+      ),
+      aw(
+        "mont-sainte-victoire",
+        "Mont Sainte-Victoire",
+        "1904",
+        "Paul Cézanne",
+        "cezanne-mont-sainte-victoire",
+        "Cubism's ancestor—form analyzed until the rectangle takes over."
+      ),
+      aw(
+        "creation-adam",
+        "Creation of Adam",
+        "1512",
+        "Michelangelo",
+        "michelangelo-creation-adam",
+        "The canon shattered and reassembled—modernism argues with every masterpiece it quotes."
+      ),
     ],
     visualAnalysis: [
       { title: "Faceting", observation: "Multiple angles coexist—time and space compressed on flat canvas." },
@@ -709,15 +923,38 @@ const baseEras: Omit<Era, "depth">[] = [
     whyItMattered: "You are living inside this chapter—your gaze completes it.",
     artists: ["Yayoi Kusama", "Kerry James Marshall", "Ai Weiwei", "Kara Walker"],
     artworks: [
-      {
-        id: "infinity",
-        title: "Infinity Mirror Rooms",
-        year: "1965–present",
-        artist: "Yayoi Kusama",
-        image:
-          artImage("yayoi-kusama", 800),
-        analysis: "Selfie architecture—obliteration of self into dotted cosmos.",
-      },
+      aw(
+        "infinity",
+        "Infinity Mirror Rooms",
+        "1965–present",
+        "Yayoi Kusama",
+        "yayoi-kusama",
+        "Selfie architecture—obliteration of self into dotted cosmos."
+      ),
+      aw(
+        "guernica",
+        "Guernica",
+        "1937",
+        "Pablo Picasso",
+        "guernica",
+        "Still the benchmark for art that answers atrocity—museums keep it contemporary by keeping it urgent."
+      ),
+      aw(
+        "water-lilies",
+        "Water Lilies",
+        "1919",
+        "Claude Monet",
+        "monet-water-lilies-1906",
+        "Installation scale before the term—environment as painting, painting as environment."
+      ),
+      aw(
+        "starry-night",
+        "The Starry Night",
+        "1889",
+        "Vincent van Gogh",
+        "van-gogh-starry-night",
+        "The most reproduced feeling on Earth—contemporary life lives inside older images."
+      ),
     ],
     visualAnalysis: [
       { title: "Participation", observation: "Viewer becomes co-author—experience over object." },

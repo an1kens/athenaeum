@@ -5,6 +5,7 @@ import { motion, useScroll, useTransform } from "framer-motion";
 import { useRef } from "react";
 import { eras } from "@/lib/data/eras";
 import { SectionHeading } from "@/components/shared/section-heading";
+import { RemoteImage } from "@/components/shared/remote-image";
 
 export function TimelineScroll() {
   const containerRef = useRef<HTMLDivElement>(null);
@@ -31,43 +32,75 @@ export function TimelineScroll() {
             />
           </div>
 
-          <div className="space-y-4 md:space-y-0">
-            {eras.map((era, i) => (
-              <motion.div
-                key={era.slug}
-                initial={{ opacity: 0, x: i % 2 === 0 ? -30 : 30 }}
-                whileInView={{ opacity: 1, x: 0 }}
-                viewport={{ once: true, margin: "-60px" }}
-                transition={{ duration: 0.7, delay: 0.05 }}
-                className={`relative flex md:min-h-[120px] ${
-                  i % 2 === 0 ? "md:flex-row" : "md:flex-row-reverse"
-                } items-center gap-8 py-8 md:py-12`}
-              >
-                <div className="hidden md:block md:w-1/2" />
-                <div
-                  className={`absolute left-4 z-10 h-3 w-3 -translate-x-1/2 rounded-full border-2 border-gold bg-charcoal md:left-1/2 ${
-                    era.immersive ? "shadow-[0_0_20px_var(--color-gold-glow)]" : ""
-                  }`}
-                />
-                <Link
-                  href={`/eras/${era.slug}`}
-                  className={`group ml-10 md:ml-0 md:w-1/2 ${
-                    i % 2 === 0 ? "md:pr-16 md:text-right" : "md:pl-16"
+          <div className="space-y-8 md:space-y-12">
+            {eras.map((era, i) => {
+              const imageOnRight = i % 2 === 0;
+              return (
+                <motion.div
+                  key={era.slug}
+                  initial={{ opacity: 0, y: 24 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true, margin: "-60px" }}
+                  transition={{ duration: 0.7, delay: 0.05 }}
+                  className={`relative flex flex-col gap-6 md:min-h-[200px] md:flex-row md:items-stretch ${
+                    imageOnRight ? "" : "md:flex-row-reverse"
                   }`}
                 >
-                  <p className="editorial-caption text-gold/80">{era.period}</p>
-                  <h3 className="mt-2 font-display text-2xl text-ivory transition-colors group-hover:text-gold md:text-3xl">
-                    {era.title}
-                  </h3>
-                  <p className="mt-2 text-sm italic text-beige/70">{era.subtitle}</p>
-                  {era.immersive && (
-                    <span className="editorial-caption mt-3 inline-block text-gold">
-                      Immersive chapter
-                    </span>
-                  )}
-                </Link>
-              </motion.div>
-            ))}
+                  <div className="hidden md:block md:w-[calc(50%-2rem)]" />
+
+                  <div
+                    className={`absolute left-4 z-20 h-3 w-3 -translate-x-1/2 rounded-full border-2 border-gold bg-charcoal md:left-1/2 ${
+                      era.immersive ? "shadow-[0_0_20px_var(--color-gold-glow)]" : ""
+                    }`}
+                  />
+
+                  <Link
+                    href={`/eras/${era.slug}`}
+                    className={`group relative ml-10 overflow-hidden art-frame md:ml-0 md:w-[calc(50%-2rem)] ${
+                      imageOnRight ? "md:mr-8" : "md:ml-8"
+                    }`}
+                  >
+                    <div className="relative aspect-[16/10] min-h-[180px] w-full md:aspect-auto md:min-h-[200px] md:h-full">
+                      <RemoteImage
+                        src={era.heroImage}
+                        alt={era.title}
+                        fill
+                        className="object-cover transition-transform duration-[1.2s] group-hover:scale-105"
+                      />
+                      <div className="absolute inset-0 bg-gradient-to-t from-charcoal/90 via-charcoal/20 to-transparent" />
+                      <div className="absolute inset-x-0 bottom-0 p-5 md:p-6">
+                        <p className="editorial-caption text-gold">{era.period}</p>
+                        <h3 className="mt-1 font-display text-2xl text-ivory transition-colors group-hover:text-gold md:text-3xl">
+                          {era.title}
+                        </h3>
+                        <p className="mt-1 text-sm italic text-beige/80">{era.subtitle}</p>
+                        {era.immersive && (
+                          <span className="editorial-caption mt-2 inline-block text-gold">
+                            Immersive chapter
+                          </span>
+                        )}
+                      </div>
+                    </div>
+                  </Link>
+
+                  <div
+                    className={`ml-10 flex flex-col justify-center md:ml-0 md:w-[calc(50%-2rem)] md:px-4 ${
+                      imageOnRight ? "md:pr-8 md:text-left" : "md:pl-8 md:text-right"
+                    }`}
+                  >
+                    <p className="line-clamp-3 text-sm leading-relaxed text-beige/75 md:text-base">
+                      {era.tagline}
+                    </p>
+                    <Link
+                      href={`/eras/${era.slug}`}
+                      className="editorial-caption mt-4 inline-flex items-center gap-2 text-gold opacity-80 transition-opacity hover:opacity-100"
+                    >
+                      Enter the era →
+                    </Link>
+                  </div>
+                </motion.div>
+              );
+            })}
           </div>
         </div>
       </div>

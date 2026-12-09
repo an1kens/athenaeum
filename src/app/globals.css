@@ -75,6 +75,31 @@
   .mask-fade-t {
     mask-image: linear-gradient(to top, black 60%, transparent 100%);
   }
+
+  .art-frame {
+    @apply overflow-hidden ring-1 ring-ivory/10 shadow-[0_24px_80px_-20px_rgba(0,0,0,0.65)];
+  }
+
+  .text-on-art {
+    text-shadow: 0 2px 24px rgba(0, 0, 0, 0.75);
+  }
+
+  @keyframes marquee {
+    from {
+      transform: translateX(0);
+    }
+    to {
+      transform: translateX(-50%);
+    }
+  }
+
+  .marquee-track {
+    animation: marquee 48s linear infinite;
+  }
+
+  .marquee-track:hover {
+    animation-play-state: paused;
+  }
 }
 
 /* Custom cursor — subtle ring on interactive zones */

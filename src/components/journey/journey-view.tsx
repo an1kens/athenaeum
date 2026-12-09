@@ -16,9 +16,9 @@ export function JourneyView() {
           src={artImage("mona-lisa", 1920)}
           alt="Mona Lisa"
           fill
-          className="object-cover opacity-40"
+          className="object-cover"
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-charcoal to-charcoal/60" />
+        <div className="absolute inset-0 bg-gradient-to-t from-charcoal via-charcoal/50 to-charcoal/20" />
         <div className="relative z-10 mx-auto w-full max-w-7xl px-6 pb-20 pt-32 lg:px-10">
           <p className="editorial-caption text-gold">The Journey</p>
           <h1 className="mt-4 font-display text-5xl font-light text-ivory md:text-7xl">
@@ -85,13 +85,14 @@ export function JourneyView() {
                   era.immersive ? "bg-gradient-to-r from-gold/5 to-transparent" : "bg-charcoal/20"
                 }`}
               >
-                <div className="relative h-32 w-full shrink-0 overflow-hidden md:h-24 md:w-40">
+                <div className="relative h-40 w-full shrink-0 overflow-hidden art-frame md:h-36 md:w-56">
                   <RemoteImage
                     src={era.heroImage}
                     alt={era.title}
                     fill
                     className="object-cover transition-transform duration-700 group-hover:scale-110"
                   />
+                  <div className="absolute inset-0 bg-charcoal/10 transition-colors group-hover:bg-transparent" />
                 </div>
                 <div className="flex-1">
                   <div className="flex flex-wrap items-baseline gap-4">
