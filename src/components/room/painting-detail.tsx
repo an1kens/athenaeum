@@ -153,7 +153,11 @@ export function PaintingDetail({
 
         {work.credit && (
           <p className="mt-10 text-xs leading-relaxed text-beige/50">
-            Image: <a href={work.credit.page} target="_blank" rel="noreferrer" className="underline hover:text-gold">Wikimedia Commons</a>
+            {work.credit.fairUse && <>{work.credit.author}. </>}
+            Image:{" "}
+            <a href={work.credit.page} target="_blank" rel="noreferrer" className="underline hover:text-gold">
+              {work.credit.page.includes("commons.") ? "Wikimedia Commons" : "Wikipedia"}
+            </a>
             {" · "}
             {work.credit.license}
           </p>

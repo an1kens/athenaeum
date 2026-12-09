@@ -9,7 +9,7 @@ export const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 export const artSrc = (id: string) => `${BASE_PATH}/art/${id}.jpg`;
 export const thumbSrc = (id: string) => `${BASE_PATH}/art/thumbs/${id}.jpg`;
 
-type Credit = { file: string; page: string; author: string; license: string; width: number; height: number };
+type Credit = { file: string; page: string; author: string; license: string; width: number; height: number; fairUse?: boolean };
 const credits = creditsJson as Record<string, Credit>;
 
 export interface Work {
@@ -22,35 +22,36 @@ export interface Work {
   note: string;
   /** width / height of the image; empty frames use their own shape */
   aspect: number;
-  /** false for the empty frames of the contemporary room */
   hasImage: boolean;
-  credit?: { file: string; page: string; author: string; license: string };
+  credit?: { file: string; page: string; author: string; license: string; fairUse?: boolean };
   deep?: ArtworkDeepAnalysis;
 }
 
-/** Work made after 1970 is still in copyright, so the last room hangs empty frames. */
-const contemporary: Omit<Work, "era" | "hasImage">[] = [
-  { id: "kusama-infinity", title: "Infinity Mirror Rooms", artist: "Yayoi Kusama", year: "1965–present", medium: "Mirrors, LED lights, water", aspect: 1, note: "Step inside and the room disappears: mirrors turn a few dozen lights into an endless field. Kusama has built these rooms for sixty years, and the queues to spend under a minute in one are now part of the work." },
-  { id: "dinner-party", title: "The Dinner Party", artist: "Judy Chicago", year: "1974–1979", medium: "Ceramic, porcelain, textile", aspect: 1.5, note: "A triangular banquet table set for 39 women from history, each with an embroidered runner and a hand-painted plate. It was mocked, then toured the world, and is now permanently installed at the Brooklyn Museum." },
-  { id: "basquiat-skull", title: "Untitled (Skull)", artist: "Jean-Michel Basquiat", year: "1981", medium: "Acrylic and oilstick on canvas", aspect: 0.85, note: "A head that is also an X-ray, a mask and a map of nerves. Basquiat went from graffiti on SoHo walls to the centre of the art market in two years, and was dead at 27." },
-  { id: "sunflower-seeds", title: "Sunflower Seeds", artist: "Ai Weiwei", year: "2010", medium: "100 million hand-painted porcelain seeds", aspect: 2.2, note: "Each seed was made and painted by hand in Jingdezhen. Poured across the floor of Tate Modern, they read as a single grey landscape until you kneel and see every seed is different, like a population." },
-  { id: "artist-is-present", title: "The Artist Is Present", artist: "Marina Abramović", year: "2010", medium: "Performance, 736 hours", aspect: 1.3, note: "For three months at MoMA, Abramović sat in silence and met the eyes of anyone who sat opposite her. Many people cried. The work exists only in the memory of those who were there, and in photographs." },
-  { id: "love-in-the-bin", title: "Love Is in the Bin", artist: "Banksy", year: "2018", medium: "Spray paint and acrylic on canvas, shredder", aspect: 0.6, note: "Seconds after selling at auction for £1 million, Girl with Balloon slid halfway through a shredder hidden in its frame. The half-destroyed painting was renamed and resold three years later for £18.6 million." },
+/** Still in copyright: shown small, credited, next to commentary (fair use). */
+const contemporary: Omit<Work, "era" | "hasImage" | "aspect">[] = [
+  { id: "kusama-infinity", title: "Infinity Mirror Room: Fireflies", artist: "Yayoi Kusama", year: "2005", medium: "Mirrors, LED lights, water", note: "Its full title is You Who Are Getting Obliterated in the Dancing Swarm of Fireflies. Step inside and the room disappears: mirrors turn a few hundred lights into an endless field. Kusama has built these rooms since 1965, and the queues to spend under a minute in one are now part of the work." },
+  { id: "dinner-party", title: "The Dinner Party", artist: "Judy Chicago", year: "1974–1979", medium: "Ceramic, porcelain, textile", note: "A triangular banquet table set for 39 women from history, each with an embroidered runner and a hand-painted plate. It was mocked, then toured the world, and is now permanently installed at the Brooklyn Museum." },
+  { id: "basquiat-skull", title: "Untitled (Skull)", artist: "Jean-Michel Basquiat", year: "1981", medium: "Acrylic and oilstick on canvas", note: "A head that is also an X-ray, a mask and a map of nerves. Basquiat went from graffiti on SoHo walls to the centre of the art market in two years, and was dead at 27." },
+  { id: "sunflower-seeds", title: "Sunflower Seeds", artist: "Ai Weiwei", year: "2010", medium: "100 million hand-painted porcelain seeds", note: "Each seed was made and painted by hand in Jingdezhen. Poured across the floor of Tate Modern, they read as a single grey landscape until you kneel and see every seed is different, like a population." },
+  { id: "artist-is-present", title: "The Artist Is Present", artist: "Marina Abramović", year: "2010", medium: "Performance, 736 hours", note: "For three months at MoMA, Abramović sat in silence and met the eyes of anyone who sat opposite her. Many people cried. The work exists only in the memory of those who were there, and in photographs." },
+  { id: "love-in-the-bin", title: "Love Is in the Bin", artist: "Banksy", year: "2018", medium: "Spray paint and acrylic on canvas, shredder", note: "Seconds after selling at auction for £1 million, Girl with Balloon slid halfway through a shredder hidden in its frame. The half-destroyed painting was renamed and resold three years later for £18.6 million." },
 ];
 
 const allWorks: Work[] = [
-  ...(worksJson as Omit<Work, "aspect" | "hasImage">[]).map((w) => {
+  ...[
+    ...(worksJson as Omit<Work, "aspect" | "hasImage">[]),
+    ...contemporary.map((w) => ({ ...w, era: "contemporary" as EraSlug })),
+  ].map((w) => {
     const c = credits[w.id];
     return {
       ...w,
       era: w.era as EraSlug,
       aspect: c ? c.width / c.height : 1.3,
-      hasImage: true,
-      credit: c ? { file: c.file, page: c.page, author: c.author, license: c.license } : undefined,
+      hasImage: Boolean(c),
+      credit: c ? { file: c.file, page: c.page, author: c.author, license: c.license, fairUse: c.fairUse } : undefined,
       deep: artworkAnalyses[w.id],
     };
   }),
-  ...contemporary.map((w) => ({ ...w, era: "contemporary" as EraSlug, hasImage: false })),
 ];
 
 export interface Wing {
@@ -174,6 +175,7 @@ export const roomCover = (slug: EraSlug) => {
     impressionism: "impression-sunrise",
     "post-impressionism": "starry-night",
     modernism: "the-kiss",
+    contemporary: "kusama-infinity",
   };
   return preferred[slug];
 };

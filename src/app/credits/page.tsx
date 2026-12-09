@@ -12,8 +12,17 @@ export default function Credits() {
       <main className="mx-auto max-w-3xl px-5 pb-20 pt-6 sm:px-10">
         <h1 className="font-display text-4xl font-light text-ivory">Image credits</h1>
         <p className="mt-4 text-beige/80">
-          Every image in the museum comes from Wikimedia Commons. Paintings are in the public domain; photographs of
-          sculpture and architecture are credited to their photographers under the licences shown.
+          Every image comes from Wikimedia Commons or Wikipedia. The paintings in rooms 1–11 are in the public domain;
+          photographs of sculpture and architecture are credited to their photographers under the licences shown.
+        </p>
+        <p className="mt-4 text-beige/80">
+          The works in Room 12 are still in copyright and belong to their artists or estates. They are shown as small,
+          low-resolution images alongside commentary, for education, under fair use. If you hold the rights to one of
+          them and would like it removed, please{" "}
+          <a href="https://github.com/an1kens/athenaeum/issues" target="_blank" rel="noreferrer" className="underline hover:text-gold">
+            open an issue
+          </a>{" "}
+          and it will be taken down.
         </p>
         {rooms.map((room) => {
           const list = works.filter((w) => w.era === room.slug);

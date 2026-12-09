@@ -502,5 +502,59 @@
     "license": "Public domain",
     "width": 1600,
     "height": 1049
+  },
+  "kusama-infinity": {
+    "file": "File:You Who Are Getting Obliterated in the Dancing Swarm of Fireflies.png",
+    "page": "https://en.wikipedia.org/wiki/File:You_Who_Are_Getting_Obliterated_in_the_Dancing_Swarm_of_Fireflies.png",
+    "author": "© Yayoi Kusama",
+    "license": "Fair use: low-resolution image for commentary",
+    "width": 440,
+    "height": 226,
+    "fairUse": true
+  },
+  "dinner-party": {
+    "file": "File:Judy Chicago The Dinner Party.JPG",
+    "page": "https://en.wikipedia.org/wiki/File:Judy_Chicago_The_Dinner_Party.JPG",
+    "author": "Artwork © Judy Chicago; photo from English Wikipedia",
+    "license": "Photo CC BY 3.0; artwork shown under fair use",
+    "width": 365,
+    "height": 273,
+    "fairUse": true
+  },
+  "basquiat-skull": {
+    "file": "File:Untitled-Head-Jean-Michel Basquiat-1981.jpg",
+    "page": "https://en.wikipedia.org/wiki/File:Untitled-Head-Jean-Michel_Basquiat-1981.jpg",
+    "author": "© Estate of Jean-Michel Basquiat",
+    "license": "Fair use: low-resolution image for commentary",
+    "width": 298,
+    "height": 350,
+    "fairUse": true
+  },
+  "sunflower-seeds": {
+    "file": "File:Sunflower Seeds by Ai Weiwei.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Sunflower_Seeds_by_Ai_Weiwei.jpg",
+    "author": "Artwork © Ai Weiwei; photo by DaringDonna",
+    "license": "Photo CC BY-SA 4.0; artwork shown under fair use",
+    "width": 900,
+    "height": 600,
+    "fairUse": true
+  },
+  "artist-is-present": {
+    "file": "File:Marina Abramović, The Artist Is Present, 2010Marina Abramović, The Artist Is Present, 2010 (4422516908).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Marina_Abramović,_The_Artist_Is_Present,_2010Marina_Abramović,_The_Artist_Is_Present,_2010_(4422516908).jpg",
+    "author": "Performance © Marina Abramović; photo by Andrew Russeth",
+    "license": "Photo CC BY-SA 2.0; artwork shown under fair use",
+    "width": 900,
+    "height": 710,
+    "fairUse": true
+  },
+  "love-in-the-bin": {
+    "file": "File:Love is in the Bin.jpg",
+    "page": "https://en.wikipedia.org/wiki/File:Love_is_in_the_Bin.jpg",
+    "author": "© Banksy; photograph by Sotheby’s",
+    "license": "Fair use: low-resolution image for commentary",
+    "width": 258,
+    "height": 387,
+    "fairUse": true
   }
 }

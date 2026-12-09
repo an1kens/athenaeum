@@ -247,7 +247,7 @@ export function GalleryRoom({
           </button>
           {room.slug === "contemporary" && (
             <p className="mx-auto mt-5 max-w-md text-sm italic text-beige/60">
-              Art made after 1970 is still in copyright, so this room hangs empty frames. Each label tells you what would be there.
+              These works are still in copyright. They hang here as small images, credited to the artists, to go with the commentary.
             </p>
           )}
         </div>
