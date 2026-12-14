@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><head><link rel="icon" href="data:,"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Image credits · Athenæum</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel&family=Cormorant+Garamond:ital,wght@0,500;1,700&display=swap">
+<style>*{box-sizing:border-box}body{margin:0 auto;max-width:720px;padding:40px 24px 80px;color:#1c1a16;background:#fff;font:500 19px/1.45 "Cormorant Garamond",Georgia,serif}h1,h2{font-family:Cinzel,serif;font-weight:400}h1{font-size:38px}h2{font-size:22px;margin:36px 0 8px}a{color:inherit}ul{list-style:none;margin:0;padding:0}li{padding:9px 0;border-top:1px solid #ddd8cc}small{display:block;font-size:16px;color:#5c564a}</style></head>
+<body><a href="../">Back to the museum</a><h1>Image credits</h1>
+<p>The images come from Wikimedia Commons and Wikipedia. Each one links to its source, where the full licence is.</p>
+<p>The works in the Contemporary room are still in copyright and belong to their artists or estates. They are shown as small images with commentary, for education, under fair use. If you hold the rights to one of them and would like it removed, please <a href="https://github.com/an1kens/athenaeum/issues">open an issue</a> and it will be taken down.</p>
+<main></main>
+<script type="module">
+import { ROOMS } from "../works.js?v=4";
+const make = (tag, text, kids = []) => { const e = document.createElement(tag); if (text) e.textContent = text; e.append(...kids); return e; };
+document.querySelector("main").append(...ROOMS.flatMap((r) => [make("h2", r.title), make("ul", "", r.works.map((w) => { const a = make("a", w.title); a.href = w.page; return make("li", "", [a, `, ${w.artist}`, make("small", w.credit)]); }))]));
+</script></body></html>

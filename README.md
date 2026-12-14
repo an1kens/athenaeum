@@ -1,35 +1,27 @@
 # Athenæum
 
-A museum of art history you can walk through.
+Learn art history by exploring Anika's very own Athenaeum: https://an1kens.github.io/athenaeum/
 
-- **The entrance:** a night-time temple facade. Open the bronze doors to go in.
-- **The Great Hall:** four wings, with a floor plan of all twelve rooms.
-- **The wings:** each holds three rooms, in order from Lascaux to the present.
-- **The rooms:** 3D galleries built with three.js. Paintings hang on lit walls with labels. Glide from one to the next with the arrow keys, scroll, swipe or a click, then open **Look closer** for notes, numbered details and things to try. A doorway at the end of each room leads to the next.
-
-The last room, Contemporary, shows works that are still in copyright. They hang as small, credited images next to commentary, under fair use, and the credits page explains how a rights holder can ask for removal.
+- **The temple:** glide in through the columns.
+- **The Great Hall:** a round hall with four doors, each in the style of its era.
+- **The wings:** behind each door is a room with three more doors, one for each period.
+- **The rooms:** twelve rooms and 69 works, from Lascaux to the present, each with a plaque.
 
 ## Run it
 
-```bash
-npm install
-npm run dev
-```
-
-## Build for GitHub Pages
+It is a plain static site with no build step.
 
 ```bash
-PAGES_BASE_PATH=/athenaeum npm run build   # static site in out/
+python3 -m http.server -d site 8000
 ```
+
+## Where things are
+
+- `site/intros.js`: the introduction to each room
+- `site/works.js`: the artworks and their plaques
+- `site/temple.js`, `hall.js`, `doors.js`, `rooms.js`: the building, made with three.js
+- `site/art/`: the images
 
 ## Images
 
-The 63 works in rooms 1–11 are public-domain images from Wikimedia Commons, stored in `public/art/` (with small versions in `public/art/thumbs/`). The collection is listed in `src/lib/gallery/works.json`. To fetch or refresh an image:
-
-```bash
-node scripts/fetch-art.mjs <id>
-```
-
-This updates `src/lib/gallery/credits.json`, and the credits page lists the source and licence of every image.
-
-The six Room 12 images were added by hand: they are small copies of fair-use images from English Wikipedia and openly licensed photos from Commons, with their sources in `credits.json`.
+Images come from Wikimedia Commons and Wikipedia, and are listed with their sources and licences on the [credits page](https://an1kens.github.io/athenaeum/credits/). The works in the Contemporary room are still in copyright and are shown small, with commentary, under fair use. If you hold the rights to one and would like it removed, please open an issue.
